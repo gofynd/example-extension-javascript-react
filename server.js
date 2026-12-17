@@ -38,7 +38,7 @@ const fdkExtension = setupFdk({
         event_map: {
             "company/product/delete": {
                 "handler": (eventName) => {  console.log(eventName)},
-                "version": '1'
+                "version": '3'
             }
         }
     },
