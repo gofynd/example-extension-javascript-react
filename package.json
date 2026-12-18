@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@gofynd/fdk-client-javascript": "^3.37.0",
-    "@gofynd/fdk-extension-javascript": "^2.1.0",
+    "@gofynd/fdk-extension-javascript": "^2.2.0",
     "axios": "^1.7.2",
     "body-parser": "^1.20.2",
     "cookie-parser": "^1.4.6",
@@ -33,5 +33,8 @@
   },
   "engines": {
     "node": ">=16.x"
+  },
+  "allowScripts": {
+    "sqlite3": true
   }
 }
